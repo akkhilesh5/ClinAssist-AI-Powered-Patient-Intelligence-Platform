@@ -1,0 +1,39 @@
+/* src/pages/Login/Auth.module.css */
+
+.container { height: 100vh; display: flex; align-items: center; justify-content: center; background-color: #f8fafc; }
+.card { background: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); width: 100%; max-width: 380px; display: flex; flex-direction: column; align-items: center; border: 1px solid #e2e8f0; }
+
+.logo { width: 72px; height: 72px; margin-bottom: 16px; object-fit: contain; }
+.title { font-size: 24px; font-weight: 700; color: #0f172a; margin: 0; }
+.subtitle { font-size: 14px; color: #64748b; margin-top: 6px; margin-bottom: 24px; text-align: center; }
+
+.form { width: 100%; display: flex; flex-direction: column; }
+.inputGroup { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; width: 100%; }
+.label { font-size: 13px; font-weight: 600; color: #475569; }
+
+.inputWrapper { position: relative; display: flex; align-items: center; }
+.input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px; outline: none; transition: border 0.2s; box-sizing: border-box; }
+.input:focus { border-color: #2563eb; }
+
+.eyeBtn { position: absolute; right: 12px; background: none; border: none; color: #94a3b8; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+.eyeBtn:hover { color: #475569; }
+
+.errorText { color: #ef4444; font-size: 12px; margin-top: 4px; font-weight: 500; }
+.apiError { width: 100%; background-color: #fef2f2; color: #ef4444; border: 1px solid #fecaca; padding: 10px; border-radius: 8px; font-size: 13px; text-align: center; margin-bottom: 16px; box-sizing: border-box; }
+
+.optionsRow { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 20px 0; font-size: 13px; }
+.checkboxLabel { display: flex; align-items: center; gap: 6px; cursor: pointer; color: #475569; }
+.link { color: #0284c7; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+.link:hover { color: #0369a1; text-decoration: underline; }
+
+.primaryBtn { width: 100%; background-color: #2563eb; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 14px; transition: background 0.2s; }
+.primaryBtn:hover { background-color: #1d4ed8; }
+.primaryBtn:disabled { opacity: 0.7; cursor: not-allowed; }
+
+.bypassBtn { width: 100%; background-color: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; padding: 10px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 13px; margin-top: 12px; transition: background 0.2s; }
+.bypassBtn:hover { background-color: #e2e8f0; }
+
+.successIcon { font-size: 48px; margin-bottom: 12px; }
+.successTitle { color: #0284c7; margin: 0 0 8px 0; font-size: 20px; }
+.successText { font-size: 14px; color: #64748b; line-height: 1.5; text-align: center; margin: 0 0 16px 0; }
+.emailHighlight { font-weight: 600; color: #1e293b; display: block; margin: 8px 0; }

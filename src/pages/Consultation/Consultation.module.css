@@ -1,0 +1,34 @@
+/* src/pages/Consultation/Consultation.module.css */
+
+.container { display: flex; flex-direction: column; gap: 20px; }
+.patientBanner { background-color: #ffffff; border: 1px solid #e2e8f0; padding: 16px 20px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; }
+.patientName { margin: 0; font-size: 20px; color: #0f172a; }
+.patientSub { font-size: 13px; color: #64748b; }
+.backBtn { background-color: #f1f5f9; border: 1px solid #cbd5e1; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card { background-color: #ffffff; border-radius: 10px; border: 1px solid #e2e8f0; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.cardHeader { display: flex; justify-content: space-between; align-items: center; }
+.cardTitle { margin: 0; font-size: 16px; color: #1e293b; }
+
+.confidenceBadge { background-color: #dcfce7; color: #15803d; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 700; }
+.statusText { font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+
+.recorderControls { display: flex; gap: 10px; }
+.recordBtn { color: #fff; border: none; padding: 10px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.recordBtnActive { background-color: #ef4444; }
+.recordBtnInactive { background-color: #2563eb; }
+.clearBtn { background-color: #f1f5f9; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 6px; cursor: pointer; }
+
+.transcriptBox { height: 170px; padding: 12px; border-radius: 8px; border: 1px solid #cbd5e1; resize: none; font-size: 14px; line-height: 1.5; outline: none; }
+.aiGenerateBtn { background-color: #0d9488; color: #fff; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 14px; }
+.printBtn { background-color: #0284c7; color: #fff; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 12px; }
+
+.formGroup { display: flex; flex-direction: column; gap: 4px; }
+.fieldLabel { font-size: 12px; font-weight: 600; color: #475569; }
+.input { padding: 9px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 14px; outline: none; }
+.textarea { padding: 9px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 14px; outline: none; height: 90px; font-family: monospace; resize: vertical; }
+
+.approveBtn { margin-top: 6px; color: #ffffff; border: none; padding: 12px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; transition: background-color 0.2s ease; }
+.approveBtnApproved { background-color: #16a34a; }
+.approveBtnPending { background-color: #2563eb; }

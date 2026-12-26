@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  
+  /* Complete Brand Color Palette */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8; /* <-- Fixed: Added 700 for hover states */
+  --color-brand-800: #1e40af; /* <-- Added 800 just in case */
+  --color-brand-900: #1e3a8a;
+}
+
+body {
+  font-size: 14px; 
+  background-color: #f8fafc;
+  color: #334155; 
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Unified Minimalist Buttons */
+.btn-primary {
+  @apply bg-brand-600 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-brand-700 hover:shadow-md active:scale-95 flex items-center justify-center gap-2 text-sm shadow-sm;
+}
+
+.btn-secondary {
+  @apply bg-white text-slate-700 border border-slate-200 px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-slate-50 hover:border-slate-300 active:scale-95 flex items-center justify-center gap-2 text-sm shadow-sm;
+}
+
+/* Global Page Entry Animation */
+.page-animate {
+  animation: fadeSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
